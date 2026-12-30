@@ -1,0 +1,77 @@
+% Compile with XeLaTeX or Tectonic: tectonic Resume_Sneha_Batchu.tex
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.5in,bottom=0.45in,left=0.6in,right=0.6in]{geometry}
+\usepackage{fontspec}
+\setmainfont{Carlito}[Ligatures=NoCommon,Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+\usepackage{enumitem,xcolor}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Resume\_Sneha\_Batchu},pdfauthor={Sneha Batchu}}
+\definecolor{linkblue}{HTML}{0B57A4}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=1em
+\setlist[itemize]{leftmargin=1.4em,labelsep=0.6em,itemsep=0.5pt,topsep=1pt,parsep=0pt,partopsep=0pt}
+\newcommand{\link}[2]{\href{#1}{\textcolor{linkblue}{#2}}}
+\newcommand{\heading}[1]{\par\vspace{5.0pt}{\centering\textbf{#1}\par}\vspace{1pt}}
+\newcommand{\job}[2]{\par\vspace{2.5pt}\textbf{#1}\hfill #2\par}
+\newcommand{\role}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\degree}[2]{#1\hfill #2\par}
+\begin{document}
+\fontsize{10.0pt}{11.6pt}\selectfont
+
+{\centering{\fontsize{15pt}{17pt}\selectfont\textbf{Sneha Batchu}}\par\vspace{2pt}
+\link{mailto:sneha.batchu10@gmail.com}{sneha.batchu10@gmail.com} \textbar{} 669-237-8476 \textbar{} \link{https://www.linkedin.com/in/sneha-batchu}{linkedin.com/in/sneha-batchu} \textbar{} \link{https://snehabatchu.com}{snehabatchu.com} \textbar{} \link{https://github.com/BatchuSneha}{github.com/BatchuSneha}\par}
+\heading{PROFESSIONAL SUMMARY}
+Senior AI \& Data Analyst with 5+ years of experience turning ambiguous business problems into measurable KPIs, predictive models and data-backed recommendations across healthcare, media, retail, and finance. Skilled in A/B experimentation, product and business analytics, and AI governance; builds and ships AI apps end to end.
+\heading{TECHNICAL SKILLS}
+\textbf{Programming:} SQL, Python (Pandas, NumPy, scikit-learn, PyTorch), PySpark, R\par
+\textbf{AI \& Machine Learning:} LLM Apps (Claude, Ollama), LLM Evaluation, Agentic AI Governance, NLP, Computer Vision (MediaPipe), XGBoost, Predictive Modeling, Time Series Forecasting\par
+\textbf{Analytics \& BI:} A/B Testing, Product Analytics, Funnels \& Retention, Tableau, Power BI, Alteryx\par
+\textbf{Platforms \& Tools:} Databricks, Snowflake, Django, React, Docker, GitHub Actions, Git\par
+\heading{EXPERIENCE}
+\job{Ernst \& Young}{San Jose, CA}
+\role{Senior AI \& Data Analyst, Technology Consulting}{February 2023 -- October 2026}
+\begin{itemize}
+  \item Built XGBoost and Random Forest models to identify high-risk churn segments for Disney's streaming platform and designed A/B tests for personalization algorithms, driving a \textbf{10\% lift in user activation/retention} and an \textbf{8\% increase in engagement}.
+  \item Drove Medicare quality analytics for Optum, analyzing 40 CMS measures to identify drivers of plan ratings; insights \textbf{improved Star ratings from 3.5 to 4.0} and contributed to \textbf{16\% revenue growth}. Led a team of 4 to deliver a HEDIS compliance reporting dashboard in Tableau that improved payer--provider governance.
+  \item Integrated an agentic AI governance framework for EY Markets and Finance operations, strengthening budget utilization analytics to detect high-risk trends early and achieving a \textbf{60\% reduction in manual monitoring effort}.
+  \item Developed assortment optimization and demand forecasting models in Databricks for Wawa stores, identifying business drivers and \textbf{reducing inventory holding costs by 10\%}.
+  \item Deployed an FAQ chatbot automating time \& expense code queries, \textbf{saving 10 support hours a week}, and led development of a dashboard on user sentiment, adoption and chatbot performance to improve its effectiveness.
+  \item Collaborated with Disney's Data Solutions \& Instrumentation team to build Glimpse, the streaming platform's user interaction tracking framework, defining event instrumentation, engagement metrics, and retention funnels.
+  \item Spearheaded development of a GenAI-powered medical report interpreter integrated with healthcare client systems, enabling structured clinical insights and secure querying while maintaining strict data privacy.
+\end{itemize}
+\heading{AI APPS}
+\job{Fit Check}{\link{https://fit-check.snehabatchu.com}{fit-check.snehabatchu.com}}
+\begin{itemize}
+  \item Built and launched an AI stylist that turns an event description into three outfits on the user's avatar, with reasons, using React, Django and Claude. Tested LLM answers against hand-labeled examples with pass marks set in advance, \textbf{comparing 3 models}.
+\end{itemize}
+\job{HastaLens}{\link{https://github.com/BatchuSneha/HastaLens}{github.com/BatchuSneha/HastaLens}}
+\begin{itemize}
+  \item Built a computer-vision app that names 47 Bharatanatyam hand gestures from a photo and explains why, using MediaPipe, scikit-learn and PyTorch. Compared 7 models; the default reaches \textbf{92\% accuracy on 921 held-out studio photos}.
+\end{itemize}
+\heading{EARLIER EXPERIENCE}
+\job{Santa Clara University, Leavey School of Business}{Santa Clara, CA}
+\role{Practicum Project}{January 2022 -- June 2022}
+\begin{itemize}
+  \item Deployed a time-series predictive model with a 95\% confidence interval to forecast Medicare Star rating thresholds over 3 years, enabling proactive planning and sustained rating improvements.
+\end{itemize}
+\vspace{2pt}
+\role{Graduate Student}{September 2021 -- December 2022}
+\begin{itemize}
+  \item Built a \link{https://tinyurl.com/GamingCaseStudySneha}{Tableau dashboard} for a sample gaming platform; traced low iPad engagement to poor gameplay on larger screens.
+\end{itemize}
+\job{Forbes Marshall Pvt. Ltd.}{Pune, India}
+\role{Design \& Development Engineer}{August 2017 -- June 2021}
+\begin{itemize}
+  \item Implemented IoT solutions for the Remote Terminal Unit (\link{https://www.forbesmarshall.com/Solutions/Product-Details/RTru\%E2\%84\%A2201}{RTrU201}), connecting \textbf{50+ field devices} to the proprietary cloud to automate remote monitoring and diagnostics, earning \textbf{India Design Mark (IDM) 2020} recognition.
+  \item Developed Tableau dashboards to generate product insights, informing RFPs and supporting sales strategy.
+\end{itemize}
+\job{Tata Consultancy Services}{Bangalore, India}
+\role{Assistant Systems Engineer}{June 2016 -- July 2017}
+\begin{itemize}
+  \item Oracle Database Administrator and SQL Developer for manufacturing client Delphi: configuration, backup, and recovery.
+\end{itemize}
+\heading{EDUCATION}
+\degree{MS in Business Analytics (3.86/4), Santa Clara University, Leavey School of Business}{September 2021 -- December 2022}
+\degree{B.Tech in Electronics \& Instrumentation Engineering (7.77/10), GITAM University, India}{July 2012 -- April 2016}
+\end{document}
